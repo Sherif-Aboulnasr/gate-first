@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="t d">
+<title id="t">One fixed check. Two different outcomes.</title><desc id="d">A slug test fails before implementation and passes after the fix. A crashed check cannot count as a baseline.</desc>
+<style>
+.flow{stroke-dasharray:8 34;animation:trace 1.9s linear infinite}
+.beat{animation:beat 2.8s ease-in-out infinite}
+.late{animation:beat 2.8s 1.4s ease-in-out infinite}
+.scan{animation:scan 7s ease-in-out infinite}
+@keyframes trace{to{stroke-dashoffset:-42}}
+@keyframes beat{0%,100%{opacity:1}50%{opacity:.28}}
+@keyframes scan{0%,10%{transform:translateX(0)}90%,100%{transform:translateX(684px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.scan{opacity:0}}
+</style>
+<defs><pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#31425b"/></pattern></defs>
+<rect x="1" y="1" width="958" height="358" rx="22" fill="#0d1420" stroke="#314256"/>
+<rect x="1" y="1" width="958" height="358" rx="22" fill="url(#grid)" stroke="none"/>
+<circle cx="46" cy="38" r="6" fill="#ffc083" class="beat"/>
+<text x="62" y="44" font-family="monospace" font-size="17" font-weight="600" fill="#ffc083" text-anchor="start">ACCEPTANCE TEST</text>
+<text x="39" y="89" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#f4f7ff" text-anchor="start">One fixed check. Two different outcomes.</text>
+<path d="M302 191H350 M610 191H660" fill="none" stroke="#314256" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" class=""/>
+<path d="M302 191H350 M610 191H660" fill="none" stroke="#ffc083" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" class="flow"/>
+<rect x="40" y="124" width="263" height="138" rx="14" fill="#162233" stroke="#314256"/>
+<text x="60" y="158" font-family="monospace" font-size="17" font-weight="600" fill="#ff8c97" text-anchor="start">01  BASELINE</text>
+<text x="60" y="201" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#f4f7ff" text-anchor="start">FAIL  ·  exit 1</text>
+<text x="60" y="235" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="500" fill="#aabbd1" text-anchor="start">Spaces remain</text>
+<rect x="349" y="124" width="262" height="138" rx="14" fill="#162233" stroke="#314256"/>
+<text x="369" y="158" font-family="monospace" font-size="17" font-weight="600" fill="#ffc083" text-anchor="start">02  BUILDER</text>
+<text x="369" y="201" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#f4f7ff" text-anchor="start">Trim and join</text>
+<text x="369" y="235" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="500" fill="#aabbd1" text-anchor="start">Same test file</text>
+<rect x="658" y="124" width="262" height="138" rx="14" fill="#162233" stroke="#314256"/>
+<text x="678" y="158" font-family="monospace" font-size="17" font-weight="600" fill="#70dfbc" text-anchor="start">03  VALIDATE</text>
+<text x="678" y="201" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#f4f7ff" text-anchor="start">PASS  ·  exit 0</text>
+<text x="678" y="235" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="500" fill="#aabbd1" text-anchor="start">blue-sky</text>
+<text x="42" y="313" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="500" fill="#aabbd1" text-anchor="start">If the grader crashes</text>
+<path d="M255 306H316m-8 -7l8 7 -8 7" fill="none" stroke="#ffc083" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" class=""/>
+<text x="340" y="313" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="500" fill="#f4f7ff" text-anchor="start">Stop and inspect the check before another round.</text>
+</svg>
